@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --gg-navy: #002B49;
+    --gg-navy-hover: #003D66;
+    --gg-blue: #2E5A88;
+    --gg-ice: #BDD5EA;
+    --gg-ice-soft: #EAF2FA;
+    --gg-green: #16794B;
+    --gg-green-soft: #ECFDF3;
+    --gg-canvas: #F6F8FB;
+    --gg-surface: #FFFFFF;
+    --gg-border: #D9E2EC;
+    --gg-text: #0F2942;
+    --gg-muted: #52667A;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--gg-canvas);
+    color: var(--gg-text);
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.font-math {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

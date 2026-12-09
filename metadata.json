@@ -1,0 +1,6 @@
+{
+  "name": "GladGym BrøkTræner",
+  "description": "Adaptiv træning, quiz, dyst og formelsamling for brøkregneregler i gymnasiet med farveskala inspireret af Gladsaxe Gymnasium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
